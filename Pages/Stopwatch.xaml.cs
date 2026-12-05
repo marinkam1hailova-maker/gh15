@@ -61,7 +61,7 @@ namespace WpfApp1.Pages
             {
                 dispatcherTimer.Stop();
                 start_stopwatch = false;
-                start.Content = "НАчать";
+                start.Content = "Начать";
             }
         }
     }
