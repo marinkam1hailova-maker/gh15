@@ -55,7 +55,7 @@ namespace WpfApp1.Pages
                 full_second = 0;
                 dispatcherTimer.Start();
                 start_stopwatch = true;
-                start.Content = "Стопп";
+                start.Content = "Стоп";
             }
             else
             {
